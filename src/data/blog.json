@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started with React",
+    "excerpt": "React makes it painless to create interactive UIs...",
+    "banner": "https://picsum.photos/800/400?random=1",
+    "author": "Tanishq Sonwane",
+    "date": "2025-08-17",
+    "tags": ["react", "frontend", "javascript"],
+    "content": "## Introduction\nReact is a powerful library...\n\n### Why React?\nBecause it's fast, modular, and popular..."
+  },
+  {
+    "id": 2,
+    "title": "TailwindCSS Tips",
+    "excerpt": "Tailwind is a utility-first CSS framework...",
+    "banner": "https://picsum.photos/800/400?random=2",
+    "author": "Guest Author",
+    "date": "2025-08-10",
+    "tags": ["tailwind", "css"],
+    "content": "### Tailwind Basics\nTailwind allows you to style quickly with utility classes..."
+  }
+]

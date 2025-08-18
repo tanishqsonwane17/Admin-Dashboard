@@ -1,9 +1,17 @@
-import React from 'react'
+// App.jsx
+import { BrowserRouter, Routes, Route } from "react-router";
+import Home from "./pages/Home";
+import BlogPost from './pages/BlogPost'
+import Navbar from "./components/NavBar";
 
-const App = () => {
+export default function App() {
   return (
-    <div>App</div>
-  )
+    <BrowserRouter>
+      <Navbar />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/post/:id" element={<BlogPost />} />
+      </Routes>
+    </BrowserRouter>
+  );
 }
-
-export default App
